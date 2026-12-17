@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+.swiftpm/
+dist/
+tools/.venv-*/
+tools/.pipcache/
+tools/CoreMLaMa/
+tools/pkgs/
+tools/models/
+tools/ort/
+tools/testassets/
+Model/*.onnx
+*.xcodeproj
+xcuserdata/
